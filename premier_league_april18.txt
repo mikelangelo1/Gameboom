@@ -1,0 +1,243 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    GAMEBOOM BETTING ANALYSIS REPORT                        ║
+║                         Saturday, April 18, 2026                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 186
+
+Breakdown by Confidence Level:
+• Very High (90%+):  0 bets
+• High (70-90%):     3 bets
+• Medium (50-70%):   12 bets
+• Low (40-50%):      74 bets
+
+Average Win Probability: 40.3%
+Best Expected Value: +283.71%
+
+✅ RECOMMENDATION: Focus on Very High and High confidence categories.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+  ✅ HIGH CONFIDENCE (70-90%) - RECOMMENDED
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 18/04 12:00 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 18/04 12:00 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 2.996
+  Combined probability: 46.7%
+  Potential return on 10 units: 29.96 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚠️  MEDIUM CONFIDENCE (50-70%) - PROCEED WITH CAUTION
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 18/04 12:00 │ Newcastle United vs Bournemouth                          │ United ML            │  1.940 │
+│ 18/04 12:00 │ Leeds United vs Wolverhampton Wanderers                  │ United ML            │  1.630 │
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Knicks 0.0           │  1.940 │
+│ 18/04 12:00 │ Newcastle United vs Bournemouth                          │ United 0.0           │  1.930 │
+│ 18/04 12:00 │ Newcastle United vs Bournemouth                          │ Bournemouth 0.0      │  1.930 │
+│ 18/04 12:00 │ Newcastle United vs Bournemouth                          │ Under 200.0          │  1.890 │
+│ 18/04 12:00 │ Tottenham Hotspur vs Brighton and Hove Albion            │ Over 200.0           │  1.870 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 80.762
+  Combined probability: 1.9%
+  Potential return on 10 units: 807.62 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎲 LOWER CONFIDENCE (40-50%) - RISKY PICKS
+═══════════════════════════════════════════════════════════════════════════════
+
+No single bets in this category.
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎯 MULTI-BET ACCUMULATORS (PARLAYS)
+═══════════════════════════════════════════════════════════════════════════════
+
+ACCUMULATOR #1 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Leeds United vs Wolverhampton Wanderers                  │ Wanderers ML         │  5.900 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 11.629
+Combined probability: 33.0%
+Expected value: +283.71%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 116.29 units
+
+ACCUMULATOR #2 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Leeds United vs Wolverhampton Wanderers                  │ Wanderers ML         │  5.900 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 8.614
+Combined probability: 39.2%
+Expected value: +238.07%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 86.14 units
+
+ACCUMULATOR #3 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Leeds United vs Wolverhampton Wanderers                  │ Wanderers ML         │  5.900 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.965
+Combined probability: 42.0%
+Expected value: +234.83%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 79.65 units
+
+ACCUMULATOR #4 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Leeds United vs Wolverhampton Wanderers                  │ Wanderers ML         │  4.130 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 8.140
+Combined probability: 33.0%
+Expected value: +168.60%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 81.40 units
+
+ACCUMULATOR #5 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Newcastle United vs Bournemouth                          │ Bournemouth ML       │  4.100 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 8.081
+Combined probability: 33.0%
+Expected value: +166.65%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 80.81 units
+
+ACCUMULATOR #6 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Tottenham Hotspur vs Brighton and Hove Albion            │ Albion ML            │  3.860 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.608
+Combined probability: 33.0%
+Expected value: +151.04%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 76.08 units
+
+ACCUMULATOR #7 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Brentford vs Fulham                                      │ Fulham ML            │  3.840 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.569
+Combined probability: 33.0%
+Expected value: +149.74%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 75.69 units
+
+ACCUMULATOR #8 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Newcastle United vs Bournemouth                          │ Bournemouth ML       │  3.740 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.372
+Combined probability: 33.0%
+Expected value: +143.23%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 73.72 units
+
+ACCUMULATOR #9 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Chelsea vs Manchester United                             │ United ML            │  3.700 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.293
+Combined probability: 33.0%
+Expected value: +140.63%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 72.93 units
+
+ACCUMULATOR #10 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:36 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:36 │ Leeds United vs Wolverhampton Wanderers                  │ Wanderers ML         │  4.130 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 6.030
+Combined probability: 39.2%
+Expected value: +136.65%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 60.30 units
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT RISK DISCLAIMER                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• These predictions are based on statistical analysis and are not guarantees
+• Past performance does not indicate future results
+• Only bet what you can afford to lose
+• Gambling can be addictive - please bet responsibly
+• Probabilities are estimates and actual outcomes may vary
+• Always verify odds with your bookmaker before placing bets
+• Consider proper bankroll management and never chase losses
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Analysis Engine                              ║
+║  Generated at: 2026-04-13 13:36:38 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝

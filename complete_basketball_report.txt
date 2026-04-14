@@ -1,0 +1,237 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    GAMEBOOM BETTING ANALYSIS REPORT                        ║
+║                         Saturday, April 18, 2026                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 69
+
+Breakdown by Confidence Level:
+• Very High (90%+):  0 bets
+• High (70-90%):     3 bets
+• Medium (50-70%):   10 bets
+• Low (40-50%):      28 bets
+
+Average Win Probability: 44.1%
+Best Expected Value: +94.82%
+
+✅ RECOMMENDATION: Focus on Very High and High confidence categories.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+  ✅ HIGH CONFIDENCE (70-90%) - RECOMMENDED
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 18/04 12:00 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 18/04 12:00 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 2.996
+  Combined probability: 46.7%
+  Potential return on 10 units: 29.96 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚠️  MEDIUM CONFIDENCE (50-70%) - PROCEED WITH CAUTION
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Hawks 0.0            │  1.980 │
+│ 18/04 12:00 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers 0.0        │  1.950 │
+│ 18/04 12:00 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets 0.0          │  1.950 │
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Knicks 0.0           │  1.940 │
+│ 18/04 12:00 │ Cleveland Cavaliers vs Toronto Raptors                   │ Over 200.0           │  1.950 │
+│ 18/04 12:00 │ Denver Nuggets vs Minnesota Timberwolves                 │ Under 200.0          │  1.950 │
+│ 18/04 12:00 │ New York Knicks vs Atlanta Hawks                         │ Over 200.0           │  1.940 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 107.747
+  Combined probability: 1.3%
+  Potential return on 10 units: 1077.47 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎲 LOWER CONFIDENCE (40-50%) - RISKY PICKS
+═══════════════════════════════════════════════════════════════════════════════
+
+No single bets in this category.
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎯 MULTI-BET ACCUMULATORS (PARLAYS)
+═══════════════════════════════════════════════════════════════════════════════
+
+ACCUMULATOR #1 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Raptors ML           │  3.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.964
+Combined probability: 39.2%
+Expected value: +94.82%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 49.64 units
+
+ACCUMULATOR #2 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Raptors ML           │  3.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.590
+Combined probability: 42.0%
+Expected value: +92.95%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 45.90 units
+
+ACCUMULATOR #3 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Raptors ML           │  3.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 5.168
+Combined probability: 35.4%
+Expected value: +82.92%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 51.68 units
+
+ACCUMULATOR #4 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Timberwolves ML      │  3.100 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.526
+Combined probability: 39.2%
+Expected value: +77.63%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 45.26 units
+
+ACCUMULATOR #5 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Timberwolves ML      │  3.100 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.185
+Combined probability: 42.0%
+Expected value: +75.92%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 41.85 units
+
+ACCUMULATOR #6 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Timberwolves ML      │  3.100 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.712
+Combined probability: 35.4%
+Expected value: +66.78%
+Recommended stake: 4.5% of bankroll
+Potential return on 10 units: 47.12 units
+
+ACCUMULATOR #7 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Hawks ML             │  2.880 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.205
+Combined probability: 39.2%
+Expected value: +65.02%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 42.05 units
+
+ACCUMULATOR #8 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Hawks ML             │  2.880 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.888
+Combined probability: 42.0%
+Expected value: +63.44%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 38.88 units
+
+ACCUMULATOR #9 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Hawks ML             │  2.880 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.378
+Combined probability: 35.4%
+Expected value: +54.94%
+Recommended stake: 4.1% of bankroll
+Potential return on 10 units: 43.78 units
+
+ACCUMULATOR #10 (3-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:31 │ Cleveland Cavaliers vs Toronto Raptors                   │ Cavaliers ML         │  1.350 │
+│ 13/04 13:31 │ Denver Nuggets vs Minnesota Timberwolves                 │ Nuggets ML           │  1.460 │
+│ 13/04 13:31 │ New York Knicks vs Atlanta Hawks                         │ Knicks ML            │  1.520 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 2.996
+Combined probability: 46.7%
+Expected value: +39.96%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 29.96 units
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT RISK DISCLAIMER                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• These predictions are based on statistical analysis and are not guarantees
+• Past performance does not indicate future results
+• Only bet what you can afford to lose
+• Gambling can be addictive - please bet responsibly
+• Probabilities are estimates and actual outcomes may vary
+• Always verify odds with your bookmaker before placing bets
+• Consider proper bankroll management and never chase losses
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Analysis Engine                              ║
+║  Generated at: 2026-04-13 13:31:56 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝

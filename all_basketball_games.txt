@@ -1,0 +1,216 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    GAMEBOOM BETTING ANALYSIS REPORT                        ║
+║                         Wednesday, April 15, 2026                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 29
+
+Breakdown by Confidence Level:
+• Very High (90%+):  0 bets
+• High (70-90%):     0 bets
+• Medium (50-70%):   10 bets
+• Low (40-50%):      0 bets
+
+Average Win Probability: 41.1%
+Best Expected Value: +35.06%
+
+✅ RECOMMENDATION: Focus on Very High and High confidence categories.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚠️  MEDIUM CONFIDENCE (50-70%) - PROCEED WITH CAUTION
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 15/04 12:00 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+│ 15/04 12:00 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 15/04 12:00 │ Phoenix Suns vs Portland Trail Blazers                   │ Blazers 0.0          │  1.990 │
+│ 15/04 12:00 │ Philadelphia 76ers vs Orlando Magic                      │ Magic 0.0            │  1.990 │
+│ 15/04 12:00 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers 0.0            │  1.980 │
+│ 15/04 12:00 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns 0.0             │  1.950 │
+│ 15/04 12:00 │ Phoenix Suns vs Portland Trail Blazers                   │ Under 200.0          │  1.950 │
+│ 15/04 12:00 │ Phoenix Suns vs Portland Trail Blazers                   │ Over 200.0           │  1.930 │
+│ 15/04 12:00 │ Philadelphia 76ers vs Orlando Magic                      │ Over 200.0           │  1.930 │
+│ 15/04 12:00 │ Philadelphia 76ers vs Orlando Magic                      │ Under 200.0          │  1.930 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 662.582
+  Combined probability: 0.3%
+  Potential return on 10 units: 6625.82 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎯 MULTI-BET ACCUMULATORS (PARLAYS)
+═══════════════════════════════════════════════════════════════════════════════
+
+ACCUMULATOR #1 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Blazers ML           │  2.500 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 4.025
+Combined probability: 33.6%
+Expected value: +35.06%
+Recommended stake: 2.9% of bankroll
+Potential return on 10 units: 40.25 units
+
+ACCUMULATOR #2 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.091
+Combined probability: 38.3%
+Expected value: +18.42%
+Recommended stake: 2.2% of bankroll
+Potential return on 10 units: 30.91 units
+
+ACCUMULATOR #3 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Blazers 0.0          │  1.990 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.821
+Combined probability: 30.4%
+Expected value: +16.14%
+Recommended stake: 1.4% of bankroll
+Potential return on 10 units: 38.21 units
+
+ACCUMULATOR #4 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ Magic 0.0            │  1.990 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.821
+Combined probability: 30.4%
+Expected value: +16.14%
+Recommended stake: 1.4% of bankroll
+Potential return on 10 units: 38.21 units
+
+ACCUMULATOR #5 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers 0.0            │  1.980 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.802
+Combined probability: 30.5%
+Expected value: +16.11%
+Recommended stake: 1.4% of bankroll
+Potential return on 10 units: 38.02 units
+
+ACCUMULATOR #6 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers ML             │  1.920 │
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns 0.0             │  1.950 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.744
+Combined probability: 31.0%
+Expected value: +16.01%
+Recommended stake: 1.5% of bankroll
+Potential return on 10 units: 37.44 units
+
+ACCUMULATOR #7 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Blazers 0.0          │  1.990 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.204
+Combined probability: 35.7%
+Expected value: +14.50%
+Recommended stake: 1.6% of bankroll
+Potential return on 10 units: 32.04 units
+
+ACCUMULATOR #8 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ Magic 0.0            │  1.990 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.204
+Combined probability: 35.7%
+Expected value: +14.50%
+Recommended stake: 1.6% of bankroll
+Potential return on 10 units: 32.04 units
+
+ACCUMULATOR #9 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Philadelphia 76ers vs Orlando Magic                      │ 76ers 0.0            │  1.980 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.188
+Combined probability: 35.9%
+Expected value: +14.47%
+Recommended stake: 1.7% of bankroll
+Potential return on 10 units: 31.88 units
+
+ACCUMULATOR #10 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns ML              │  1.610 │
+│ 13/04 13:30 │ Phoenix Suns vs Portland Trail Blazers                   │ Suns 0.0             │  1.950 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 3.139
+Combined probability: 36.4%
+Expected value: +14.37%
+Recommended stake: 1.7% of bankroll
+Potential return on 10 units: 31.39 units
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT RISK DISCLAIMER                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• These predictions are based on statistical analysis and are not guarantees
+• Past performance does not indicate future results
+• Only bet what you can afford to lose
+• Gambling can be addictive - please bet responsibly
+• Probabilities are estimates and actual outcomes may vary
+• Always verify odds with your bookmaker before placing bets
+• Consider proper bankroll management and never chase losses
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Analysis Engine                              ║
+║  Generated at: 2026-04-13 13:30:33 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝

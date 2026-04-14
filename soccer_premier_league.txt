@@ -1,0 +1,236 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    GAMEBOOM BETTING ANALYSIS REPORT                        ║
+║                         Sunday, April 19, 2026                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 111
+
+Breakdown by Confidence Level:
+• Very High (90%+):  0 bets
+• High (70-90%):     1 bets
+• Medium (50-70%):   9 bets
+• Low (40-50%):      6 bets
+
+Average Win Probability: 38.0%
+Best Expected Value: +259.93%
+
+✅ RECOMMENDATION: Focus on Very High and High confidence categories.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+  ✅ HIGH CONFIDENCE (70-90%) - RECOMMENDED
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 19/04 12:00 │ Los Angeles Lakers vs Houston Rockets                    │ Rockets ML           │  1.520 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 1.520
+  Combined probability: 70.8%
+  Potential return on 10 units: 15.20 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚠️  MEDIUM CONFIDENCE (50-70%) - PROCEED WITH CAUTION
+═══════════════════════════════════════════════════════════════════════════════
+
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 19/04 12:00 │ Manchester City vs Arsenal                               │ City ML              │  1.870 │
+│ 19/04 12:00 │ Aston Villa vs Sunderland                                │ Villa ML             │  1.650 │
+│ 19/04 12:00 │ Nottingham Forest vs Burnley                             │ Forest ML            │  1.540 │
+│ 19/04 12:00 │ Nottingham Forest vs Burnley                             │ Burnley 0.0          │  1.960 │
+│ 19/04 12:00 │ Los Angeles Lakers vs Houston Rockets                    │ Lakers 0.0           │  1.950 │
+│ 19/04 12:00 │ Los Angeles Lakers vs Houston Rockets                    │ Rockets 0.0          │  1.940 │
+│ 19/04 12:00 │ Manchester City vs Arsenal                               │ City 0.0             │  1.850 │
+│ 19/04 12:00 │ Los Angeles Lakers vs Houston Rockets                    │ Under 200.0          │  1.930 │
+│ 19/04 12:00 │ Manchester City vs Arsenal                               │ Over 200.0           │  1.870 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+If combined as accumulator:
+  Overall odds: 235.239
+  Combined probability: 0.7%
+  Potential return on 10 units: 2352.39 units
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎲 LOWER CONFIDENCE (40-50%) - RISKY PICKS
+═══════════════════════════════════════════════════════════════════════════════
+
+No single bets in this category.
+
+═══════════════════════════════════════════════════════════════════════════════
+  🎯 MULTI-BET ACCUMULATORS (PARLAYS)
+═══════════════════════════════════════════════════════════════════════════════
+
+ACCUMULATOR #1 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Villa ML             │  1.650 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  6.650 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 10.973
+Combined probability: 32.8%
+Expected value: +259.93%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 109.72 units
+
+ACCUMULATOR #2 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Forest ML            │  1.540 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  6.650 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 10.241
+Combined probability: 35.0%
+Expected value: +258.10%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 102.41 units
+
+ACCUMULATOR #3 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Los Angeles Lakers vs Houston Rockets                    │ Rockets ML           │  1.520 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  6.650 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 10.108
+Combined probability: 35.4%
+Expected value: +257.77%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 101.08 units
+
+ACCUMULATOR #4 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Villa ML             │  1.650 │
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Sunderland ML        │  5.800 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 9.570
+Combined probability: 32.8%
+Expected value: +213.92%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 95.70 units
+
+ACCUMULATOR #5 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Forest ML            │  1.540 │
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Sunderland ML        │  5.800 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 8.932
+Combined probability: 35.0%
+Expected value: +212.33%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 89.32 units
+
+ACCUMULATOR #6 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Los Angeles Lakers vs Houston Rockets                    │ Rockets ML           │  1.520 │
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Sunderland ML        │  5.800 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 8.816
+Combined probability: 35.4%
+Expected value: +212.04%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 88.16 units
+
+ACCUMULATOR #7 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Villa ML             │  1.650 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  4.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.260
+Combined probability: 32.8%
+Expected value: +138.15%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 72.60 units
+
+ACCUMULATOR #8 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Forest ML            │  1.540 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  4.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 6.776
+Combined probability: 35.0%
+Expected value: +136.94%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 67.76 units
+
+ACCUMULATOR #9 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Los Angeles Lakers vs Houston Rockets                    │ Rockets ML           │  1.520 │
+│ 13/04 13:37 │ Nottingham Forest vs Burnley                             │ Burnley ML           │  4.400 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 6.688
+Combined probability: 35.4%
+Expected value: +136.72%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 66.88 units
+
+ACCUMULATOR #10 (2-Fold)
+───────────────────────────────────────────────────────────────────────────────
+┌────────────┬──────────────────────────────────────────────────────────┬──────────────────────┬────────┐
+│ Date/Time  │ Matchup                                                  │ Bet Type             │ Odds   │
+├────────────┼──────────────────────────────────────────────────────────┼──────────────────────┼────────┤
+│ 13/04 13:37 │ Aston Villa vs Sunderland                                │ Villa ML             │  1.650 │
+│ 13/04 13:37 │ Manchester City vs Arsenal                               │ Arsenal ML           │  4.350 │
+└────────────┴──────────────────────────────────────────────────────────┴──────────────────────┴────────┘
+
+Overall odds: 7.177
+Combined probability: 32.8%
+Expected value: +135.44%
+Recommended stake: 5.0% of bankroll
+Potential return on 10 units: 71.77 units
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT RISK DISCLAIMER                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• These predictions are based on statistical analysis and are not guarantees
+• Past performance does not indicate future results
+• Only bet what you can afford to lose
+• Gambling can be addictive - please bet responsibly
+• Probabilities are estimates and actual outcomes may vary
+• Always verify odds with your bookmaker before placing bets
+• Consider proper bankroll management and never chase losses
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Analysis Engine                              ║
+║  Generated at: 2026-04-13 13:37:56 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝
