@@ -1,0 +1,207 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║            GAMEBOOM SOCCER BETTING ANALYSIS REPORT                         ║
+║                    Sunday, April 19, 2026                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 33
+
+Value Breakdown:
+• High Value (15%+ EV):    25 bets
+• Medium Value (5-15% EV): 0 bets
+• Standard (0-5% EV):      8 bets
+
+Average Expected Value: +55.87%
+Best Opportunity EV: +78.08%
+
+✅ FOCUS: Look for matches with strong form differentials and home advantage.
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Everton vs Liverpool
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Everton Win: 50.7%
+• Draw:     23.6%
+• Liverpool Win: 25.7%
+
+Expected Goals:
+• Everton (Home): 1.75 goals
+• Liverpool (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Everton (Home): W-W-W-W-W (15 pts)
+• Liverpool (Away): W-D-W-L-D (8 pts)
+
+Team Statistics:
+• Everton avg goals scored/game: 1.75 (home: 1.87)
+• Everton avg goals conceded/game: 1.10 (home: 0.93)
+• Liverpool avg goals scored/game: 1.75 (away: 1.60)
+• Liverpool avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  3.51 │    50.7% │  +78.08% │    5.0% │
+│ Home Win                                  │  3.51 │    50.7% │  +78.08% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Aston Villa vs Sunderland
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Aston Villa Win: 50.7%
+• Draw:     23.6%
+• Sunderland Win: 25.7%
+
+Expected Goals:
+• Aston Villa (Home): 1.75 goals
+• Sunderland (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Aston Villa (Home): W-D-W-D-W (11 pts)
+• Sunderland (Away): L-D-W-L-W (7 pts)
+
+Team Statistics:
+• Aston Villa avg goals scored/game: 1.75 (home: 1.87)
+• Aston Villa avg goals conceded/game: 1.10 (home: 0.93)
+• Sunderland avg goals scored/game: 1.75 (away: 1.60)
+• Sunderland avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Nottingham Forest vs Burnley
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Nottingham Forest Win: 50.7%
+• Draw:     23.6%
+• Burnley Win: 25.7%
+
+Expected Goals:
+• Nottingham Forest (Home): 1.75 goals
+• Burnley (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Nottingham Forest (Home): W-W-W-W-D (13 pts)
+• Burnley (Away): W-L-L-W-W (9 pts)
+
+Team Statistics:
+• Nottingham Forest avg goals scored/game: 1.75 (home: 1.87)
+• Nottingham Forest avg goals conceded/game: 1.10 (home: 0.93)
+• Burnley avg goals scored/game: 1.75 (away: 1.60)
+• Burnley avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Manchester City vs Arsenal
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Manchester City Win: 50.7%
+• Draw:     23.6%
+• Arsenal Win: 25.7%
+
+Expected Goals:
+• Manchester City (Home): 1.75 goals
+• Arsenal (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Manchester City (Home): D-W-W-W-W (13 pts)
+• Arsenal (Away): D-D-W-L-W (8 pts)
+
+Team Statistics:
+• Manchester City avg goals scored/game: 1.75 (home: 1.87)
+• Manchester City avg goals conceded/game: 1.10 (home: 0.93)
+• Arsenal avg goals scored/game: 1.75 (away: 1.60)
+• Arsenal avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT NOTES                                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• Probabilities calculated using Poisson distribution and team statistics
+• Expected Value (EV) shows potential profit/loss percentage
+• Stake % shows recommended percentage of bankroll (based on Kelly Criterion)
+• Higher form points indicate better recent performance (W=3pts, D=1pt, L=0pts)
+• Always bet responsibly and within your means
+• Past statistics do not guarantee future results
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Soccer Analysis Engine                      ║
+║  Generated at: 2026-04-14 09:40:15 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝

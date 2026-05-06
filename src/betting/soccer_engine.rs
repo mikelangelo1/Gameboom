@@ -27,15 +27,29 @@ impl SoccerBettingEngine {
         let start = date.date_naive().and_hms_opt(0, 0, 0).unwrap().and_utc();
         let end = date.date_naive().and_hms_opt(23, 59, 59).unwrap().and_utc();
 
-        tracing::info!("Generating soccer betting options for {}", date.format("%Y-%m-%d"));
+        self.generate_date_range_options(start, end, min_probability).await
+    }
+
+    /// Generate betting options for a date range
+    pub async fn generate_date_range_options(
+        &self,
+        start_date: DateTime<Utc>,
+        end_date: DateTime<Utc>,
+        min_probability: f64,
+    ) -> Result<Vec<SoccerBettingOption>> {
+        tracing::info!("Generating soccer betting options from {} to {}",
+            start_date.format("%Y-%m-%d"),
+            end_date.format("%Y-%m-%d")
+        );
 
         let mut all_options = Vec::new();
 
-        // Get soccer games for this date
-        let games = self.repo.get_upcoming_games("soccer", 30).await?;
+        // Get soccer games - fetch enough days to cover the range
+        let days_range = (end_date - start_date).num_days().max(1) + 7;
+        let games = self.repo.get_upcoming_games("soccer", days_range).await?;
 
         for game in games {
-            if game.scheduled_time >= start && game.scheduled_time <= end {
+            if game.scheduled_time >= start_date && game.scheduled_time < end_date {
                 tracing::info!("Analyzing soccer match: {} vs {}", game.home_team_id, game.away_team_id);
 
                 // Perform real analysis

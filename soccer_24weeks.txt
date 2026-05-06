@@ -1,0 +1,1105 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║            GAMEBOOM SOCCER BETTING ANALYSIS REPORT                         ║
+║                    Tuesday, April 14, 2026                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 EXECUTIVE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+Total Betting Opportunities: 290
+
+Value Breakdown:
+• High Value (15%+ EV):    233 bets
+• Medium Value (5-15% EV): 17 bets
+• Standard (0-5% EV):      40 bets
+
+Average Expected Value: +57.56%
+Best Opportunity EV: +559.55%
+
+✅ FOCUS: Look for matches with strong form differentials and home advantage.
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Burnley vs Manchester City
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Burnley Win: 50.7%
+• Draw:     23.6%
+• Manchester City Win: 25.7%
+
+Expected Goals:
+• Burnley (Home): 1.75 goals
+• Manchester City (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Burnley (Home): L-W-W-L-L (6 pts)
+• Manchester City (Away): D-W-D-D-W (9 pts)
+
+Team Statistics:
+• Burnley avg goals scored/game: 1.75 (home: 1.87)
+• Burnley avg goals conceded/game: 1.10 (home: 0.93)
+• Manchester City avg goals scored/game: 1.75 (away: 1.60)
+• Manchester City avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │ 13.00 │    50.7% │ +559.55% │    5.0% │
+│ Home Win                                  │ 13.00 │    50.7% │ +559.55% │    5.0% │
+│ Home Win                                  │ 13.00 │    50.7% │ +559.55% │    5.0% │
+│ Home Win                                  │ 12.00 │    50.7% │ +508.82% │    5.0% │
+│ Home Win                                  │ 12.00 │    50.7% │ +508.82% │    5.0% │
+│ Home Win                                  │ 12.00 │    50.7% │ +508.82% │    5.0% │
+│ Home Win                                  │ 12.00 │    50.7% │ +508.82% │    5.0% │
+│ Home Win                                  │ 11.00 │    50.7% │ +458.08% │    5.0% │
+│ Home Win                                  │ 10.40 │    50.7% │ +427.64% │    5.0% │
+│ Home Win                                  │ 10.10 │    50.7% │ +412.42% │    5.0% │
+│ Home Win                                  │ 10.10 │    50.7% │ +412.42% │    5.0% │
+│ Home Win                                  │ 10.00 │    50.7% │ +407.35% │    5.0% │
+│ Home Win                                  │ 10.00 │    50.7% │ +407.35% │    5.0% │
+│ Home Win                                  │  9.25 │    50.7% │ +369.30% │    5.0% │
+│ Home Win                                  │  9.25 │    50.7% │ +369.30% │    5.0% │
+│ Home Win                                  │  9.25 │    50.7% │ +369.30% │    5.0% │
+│ Home Win                                  │  9.00 │    50.7% │ +356.61% │    5.0% │
+│ Home Win                                  │  9.00 │    50.7% │ +356.61% │    5.0% │
+│ Home Win                                  │  9.00 │    50.7% │ +356.61% │    5.0% │
+│ Over 2.5 Goals                            │  2.13 │    56.2% │  +19.62% │    5.0% │
+│ Over 2.5 Goals                            │  2.13 │    56.2% │  +19.62% │    5.0% │
+│ Over 2.5 Goals                            │  2.05 │    56.2% │  +15.13% │    5.0% │
+│ Over 2.5 Goals                            │  2.05 │    56.2% │  +15.13% │    5.0% │
+│ Over 2.5 Goals                            │  2.05 │    56.2% │  +15.13% │    5.0% │
+│ Over 2.5 Goals                            │  2.04 │    56.2% │  +14.57% │    5.0% │
+│ Over 2.5 Goals                            │  2.04 │    56.2% │  +14.57% │    5.0% │
+│ Over 2.5 Goals                            │  2.04 │    56.2% │  +14.57% │    5.0% │
+│ Over 2.5 Goals                            │  2.04 │    56.2% │  +14.57% │    5.0% │
+│ Over 2.5 Goals                            │  2.02 │    56.2% │  +13.45% │    4.5% │
+│ Over 2.5 Goals                            │  2.02 │    56.2% │  +13.45% │    4.5% │
+│ Over 2.5 Goals                            │  2.02 │    56.2% │  +13.45% │    4.5% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Everton vs Liverpool
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Everton Win: 50.7%
+• Draw:     23.6%
+• Liverpool Win: 25.7%
+
+Expected Goals:
+• Everton (Home): 1.75 goals
+• Liverpool (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Everton (Home): L-W-L-D-D (5 pts)
+• Liverpool (Away): D-W-D-L-L (5 pts)
+
+Team Statistics:
+• Everton avg goals scored/game: 1.75 (home: 1.87)
+• Everton avg goals conceded/game: 1.10 (home: 0.93)
+• Liverpool avg goals scored/game: 1.75 (away: 1.60)
+• Liverpool avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  3.51 │    50.7% │  +78.08% │    5.0% │
+│ Home Win                                  │  3.51 │    50.7% │  +78.08% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.35 │    50.7% │  +69.96% │    5.0% │
+│ Home Win                                  │  3.35 │    50.7% │  +69.96% │    5.0% │
+│ Home Win                                  │  3.35 │    50.7% │  +69.96% │    5.0% │
+│ Home Win                                  │  3.30 │    50.7% │  +67.42% │    5.0% │
+│ Home Win                                  │  3.30 │    50.7% │  +67.42% │    5.0% │
+│ Home Win                                  │  3.28 │    50.7% │  +66.41% │    5.0% │
+│ Home Win                                  │  3.24 │    50.7% │  +64.38% │    5.0% │
+│ Home Win                                  │  3.24 │    50.7% │  +64.38% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Wolverhampton Wanderers vs Tottenham Hotspur
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Wolverhampton Wanderers Win: 50.7%
+• Draw:     23.6%
+• Tottenham Hotspur Win: 25.7%
+
+Expected Goals:
+• Wolverhampton Wanderers (Home): 1.75 goals
+• Tottenham Hotspur (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Wolverhampton Wanderers (Home): L-W-W-W-L (9 pts)
+• Tottenham Hotspur (Away): L-W-D-L-W (7 pts)
+
+Team Statistics:
+• Wolverhampton Wanderers avg goals scored/game: 1.75 (home: 1.87)
+• Wolverhampton Wanderers avg goals conceded/game: 1.10 (home: 0.93)
+• Tottenham Hotspur avg goals scored/game: 1.75 (away: 1.60)
+• Tottenham Hotspur avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.50 │    50.7% │  +77.57% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.45 │    50.7% │  +75.04% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.40 │    50.7% │  +72.50% │    5.0% │
+│ Home Win                                  │  3.38 │    50.7% │  +71.48% │    5.0% │
+│ Home Win                                  │  3.38 │    50.7% │  +71.48% │    5.0% │
+│ Home Win                                  │  3.35 │    50.7% │  +69.96% │    5.0% │
+│ Home Win                                  │  3.34 │    50.7% │  +69.45% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Sunderland vs Nottingham Forest
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Sunderland Win: 50.7%
+• Draw:     23.6%
+• Nottingham Forest Win: 25.7%
+
+Expected Goals:
+• Sunderland (Home): 1.75 goals
+• Nottingham Forest (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Sunderland (Home): W-L-W-D-D (8 pts)
+• Nottingham Forest (Away): L-L-D-W-W (7 pts)
+
+Team Statistics:
+• Sunderland avg goals scored/game: 1.75 (home: 1.87)
+• Sunderland avg goals conceded/game: 1.10 (home: 0.93)
+• Nottingham Forest avg goals scored/game: 1.75 (away: 1.60)
+• Nottingham Forest avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.90 │    50.7% │  +47.13% │    5.0% │
+│ Home Win                                  │  2.90 │    50.7% │  +47.13% │    5.0% │
+│ Home Win                                  │  2.90 │    50.7% │  +47.13% │    5.0% │
+│ Home Win                                  │  2.87 │    50.7% │  +45.61% │    5.0% │
+│ Home Win                                  │  2.87 │    50.7% │  +45.61% │    5.0% │
+│ Home Win                                  │  2.87 │    50.7% │  +45.61% │    5.0% │
+│ Home Win                                  │  2.87 │    50.7% │  +45.61% │    5.0% │
+│ Home Win                                  │  2.83 │    50.7% │  +43.58% │    5.0% │
+│ Home Win                                  │  2.83 │    50.7% │  +43.58% │    5.0% │
+│ Home Win                                  │  2.83 │    50.7% │  +43.58% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Home Win                                  │  2.80 │    50.7% │  +42.06% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.06 │    56.2% │  +15.69% │    5.0% │
+│ Over 2.5 Goals                            │  2.05 │    56.2% │  +15.13% │    5.0% │
+│ Over 2.5 Goals                            │  2.05 │    56.2% │  +15.13% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Fulham vs Aston Villa
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Fulham Win: 50.7%
+• Draw:     23.6%
+• Aston Villa Win: 25.7%
+
+Expected Goals:
+• Fulham (Home): 1.75 goals
+• Aston Villa (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Fulham (Home): L-W-D-W-W (10 pts)
+• Aston Villa (Away): L-L-L-W-L (3 pts)
+
+Team Statistics:
+• Fulham avg goals scored/game: 1.75 (home: 1.87)
+• Fulham avg goals conceded/game: 1.10 (home: 0.93)
+• Aston Villa avg goals scored/game: 1.75 (away: 1.60)
+• Aston Villa avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.72 │    50.7% │  +38.00% │    5.0% │
+│ Home Win                                  │  2.72 │    50.7% │  +38.00% │    5.0% │
+│ Home Win                                  │  2.72 │    50.7% │  +38.00% │    5.0% │
+│ Home Win                                  │  2.72 │    50.7% │  +38.00% │    5.0% │
+│ Home Win                                  │  2.69 │    50.7% │  +36.48% │    5.0% │
+│ Home Win                                  │  2.69 │    50.7% │  +36.48% │    5.0% │
+│ Home Win                                  │  2.69 │    50.7% │  +36.48% │    5.0% │
+│ Home Win                                  │  2.65 │    50.7% │  +34.45% │    5.0% │
+│ Home Win                                  │  2.65 │    50.7% │  +34.45% │    5.0% │
+│ Home Win                                  │  2.65 │    50.7% │  +34.45% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Tottenham Hotspur vs Brighton and Hove Albion
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Tottenham Hotspur Win: 50.7%
+• Draw:     23.6%
+• Brighton and Hove Albion Win: 25.7%
+
+Expected Goals:
+• Tottenham Hotspur (Home): 1.75 goals
+• Brighton and Hove Albion (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Tottenham Hotspur (Home): D-W-W-D-L (8 pts)
+• Brighton and Hove Albion (Away): W-L-D-W-W (10 pts)
+
+Team Statistics:
+• Tottenham Hotspur avg goals scored/game: 1.75 (home: 1.87)
+• Tottenham Hotspur avg goals conceded/game: 1.10 (home: 0.93)
+• Brighton and Hove Albion avg goals scored/game: 1.75 (away: 1.60)
+• Brighton and Hove Albion avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.70 │    50.7% │  +36.98% │    5.0% │
+│ Home Win                                  │  2.70 │    50.7% │  +36.98% │    5.0% │
+│ Home Win                                  │  2.70 │    50.7% │  +36.98% │    5.0% │
+│ Home Win                                  │  2.70 │    50.7% │  +36.98% │    5.0% │
+│ Home Win                                  │  2.68 │    50.7% │  +35.97% │    5.0% │
+│ Home Win                                  │  2.68 │    50.7% │  +35.97% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.64 │    50.7% │  +33.94% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.63 │    50.7% │  +33.43% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.60 │    50.7% │  +31.91% │    5.0% │
+│ Home Win                                  │  2.59 │    50.7% │  +31.40% │    5.0% │
+│ Home Win                                  │  2.59 │    50.7% │  +31.40% │    5.0% │
+│ Home Win                                  │  2.59 │    50.7% │  +31.40% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ West Ham United vs Everton
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• West Ham United Win: 50.7%
+• Draw:     23.6%
+• Everton Win: 25.7%
+
+Expected Goals:
+• West Ham United (Home): 1.75 goals
+• Everton (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• West Ham United (Home): L-W-W-D-L (7 pts)
+• Everton (Away): W-D-W-L-D (8 pts)
+
+Team Statistics:
+• West Ham United avg goals scored/game: 1.75 (home: 1.87)
+• West Ham United avg goals conceded/game: 1.10 (home: 0.93)
+• Everton avg goals scored/game: 1.75 (away: 1.60)
+• Everton avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.67 │    50.7% │  +35.46% │    5.0% │
+│ Home Win                                  │  2.62 │    50.7% │  +32.93% │    5.0% │
+│ Home Win                                  │  2.62 │    50.7% │  +32.93% │    5.0% │
+│ Home Win                                  │  2.62 │    50.7% │  +32.93% │    5.0% │
+│ Home Win                                  │  2.55 │    50.7% │  +29.37% │    5.0% │
+│ Home Win                                  │  2.55 │    50.7% │  +29.37% │    5.0% │
+│ Home Win                                  │  2.55 │    50.7% │  +29.37% │    5.0% │
+│ Home Win                                  │  2.52 │    50.7% │  +27.85% │    5.0% │
+│ Home Win                                  │  2.52 │    50.7% │  +27.85% │    5.0% │
+│ Home Win                                  │  2.51 │    50.7% │  +27.34% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Liverpool vs Crystal Palace
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Liverpool Win: 50.7%
+• Draw:     23.6%
+• Crystal Palace Win: 25.7%
+
+Expected Goals:
+• Liverpool (Home): 1.75 goals
+• Crystal Palace (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Liverpool (Home): D-W-W-W-W (13 pts)
+• Crystal Palace (Away): W-L-D-W-W (10 pts)
+
+Team Statistics:
+• Liverpool avg goals scored/game: 1.75 (home: 1.87)
+• Liverpool avg goals conceded/game: 1.10 (home: 0.93)
+• Crystal Palace avg goals scored/game: 1.75 (away: 1.60)
+• Crystal Palace avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Over 2.5 Goals                            │  2.38 │    56.2% │  +33.66% │    5.0% │
+│ Over 2.5 Goals                            │  2.38 │    56.2% │  +33.66% │    5.0% │
+│ Over 2.5 Goals                            │  2.38 │    56.2% │  +33.66% │    5.0% │
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Chelsea vs Manchester United
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Chelsea Win: 50.7%
+• Draw:     23.6%
+• Manchester United Win: 25.7%
+
+Expected Goals:
+• Chelsea (Home): 1.75 goals
+• Manchester United (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Chelsea (Home): W-W-D-D-W (11 pts)
+• Manchester United (Away): D-L-D-D-L (3 pts)
+
+Team Statistics:
+• Chelsea avg goals scored/game: 1.75 (home: 1.87)
+• Chelsea avg goals conceded/game: 1.10 (home: 0.93)
+• Manchester United avg goals scored/game: 1.75 (away: 1.60)
+• Manchester United avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Over 2.5 Goals                            │  2.33 │    56.2% │  +30.86% │    5.0% │
+│ Over 2.5 Goals                            │  2.32 │    56.2% │  +30.30% │    5.0% │
+│ Over 2.5 Goals                            │  2.32 │    56.2% │  +30.30% │    5.0% │
+│ Over 2.5 Goals                            │  2.29 │    56.2% │  +28.61% │    5.0% │
+│ Over 2.5 Goals                            │  2.29 │    56.2% │  +28.61% │    5.0% │
+│ Over 2.5 Goals                            │  2.29 │    56.2% │  +28.61% │    5.0% │
+│ Over 2.5 Goals                            │  2.25 │    56.2% │  +26.36% │    5.0% │
+│ Over 2.5 Goals                            │  2.25 │    56.2% │  +26.36% │    5.0% │
+│ Over 2.5 Goals                            │  2.25 │    56.2% │  +26.36% │    5.0% │
+│ Home Win                                  │  2.36 │    50.7% │  +19.73% │    5.0% │
+│ Home Win                                  │  2.36 │    50.7% │  +19.73% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.30 │    50.7% │  +16.69% │    5.0% │
+│ Home Win                                  │  2.30 │    50.7% │  +16.69% │    5.0% │
+│ Home Win                                  │  2.30 │    50.7% │  +16.69% │    5.0% │
+│ Home Win                                  │  2.30 │    50.7% │  +16.69% │    5.0% │
+│ Home Win                                  │  2.30 │    50.7% │  +16.69% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Manchester United vs Brentford
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Manchester United Win: 50.7%
+• Draw:     23.6%
+• Brentford Win: 25.7%
+
+Expected Goals:
+• Manchester United (Home): 1.75 goals
+• Brentford (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Manchester United (Home): L-W-W-L-D (7 pts)
+• Brentford (Away): W-W-W-W-D (13 pts)
+
+Team Statistics:
+• Manchester United avg goals scored/game: 1.75 (home: 1.87)
+• Manchester United avg goals conceded/game: 1.10 (home: 0.93)
+• Brentford avg goals scored/game: 1.75 (away: 1.60)
+• Brentford avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Over 2.5 Goals                            │  2.31 │    56.2% │  +29.73% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Brighton and Hove Albion vs Chelsea
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Brighton and Hove Albion Win: 50.7%
+• Draw:     23.6%
+• Chelsea Win: 25.7%
+
+Expected Goals:
+• Brighton and Hove Albion (Home): 1.75 goals
+• Chelsea (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Brighton and Hove Albion (Home): W-W-L-W-W (12 pts)
+• Chelsea (Away): W-L-L-W-D (7 pts)
+
+Team Statistics:
+• Brighton and Hove Albion avg goals scored/game: 1.75 (home: 1.87)
+• Brighton and Hove Albion avg goals conceded/game: 1.10 (home: 0.93)
+• Chelsea avg goals scored/game: 1.75 (away: 1.60)
+• Chelsea avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.50 │    50.7% │  +26.84% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.48 │    50.7% │  +25.82% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.45 │    50.7% │  +24.30% │    5.0% │
+│ Home Win                                  │  2.42 │    50.7% │  +22.78% │    5.0% │
+│ Home Win                                  │  2.42 │    50.7% │  +22.78% │    5.0% │
+│ Home Win                                  │  2.42 │    50.7% │  +22.78% │    5.0% │
+│ Home Win                                  │  2.40 │    50.7% │  +21.76% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Over 2.5 Goals                            │  2.14 │    56.2% │  +20.19% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Newcastle United vs Bournemouth
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Newcastle United Win: 50.7%
+• Draw:     23.6%
+• Bournemouth Win: 25.7%
+
+Expected Goals:
+• Newcastle United (Home): 1.75 goals
+• Bournemouth (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Newcastle United (Home): W-W-D-L-L (7 pts)
+• Bournemouth (Away): W-L-W-W-W (12 pts)
+
+Team Statistics:
+• Newcastle United avg goals scored/game: 1.75 (home: 1.87)
+• Newcastle United avg goals conceded/game: 1.10 (home: 0.93)
+• Bournemouth avg goals scored/game: 1.75 (away: 1.60)
+• Bournemouth avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Over 2.5 Goals                            │  2.17 │    56.2% │  +21.87% │    5.0% │
+│ Over 2.5 Goals                            │  2.15 │    56.2% │  +20.75% │    5.0% │
+│ Over 2.5 Goals                            │  2.15 │    56.2% │  +20.75% │    5.0% │
+│ Over 2.5 Goals                            │  2.15 │    56.2% │  +20.75% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.10 │    56.2% │  +17.94% │    5.0% │
+│ Over 2.5 Goals                            │  2.09 │    56.2% │  +17.38% │    5.0% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Crystal Palace vs West Ham United
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Crystal Palace Win: 50.7%
+• Draw:     23.6%
+• West Ham United Win: 25.7%
+
+Expected Goals:
+• Crystal Palace (Home): 1.75 goals
+• West Ham United (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Crystal Palace (Home): W-D-W-W-D (11 pts)
+• West Ham United (Away): D-W-W-W-W (13 pts)
+
+Team Statistics:
+• Crystal Palace avg goals scored/game: 1.75 (home: 1.87)
+• Crystal Palace avg goals conceded/game: 1.10 (home: 0.93)
+• West Ham United avg goals scored/game: 1.75 (away: 1.60)
+• West Ham United avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.32 │    50.7% │  +17.70% │    5.0% │
+│ Home Win                                  │  2.29 │    50.7% │  +16.18% │    5.0% │
+│ Home Win                                  │  2.29 │    50.7% │  +16.18% │    5.0% │
+│ Home Win                                  │  2.29 │    50.7% │  +16.18% │    5.0% │
+│ Home Win                                  │  2.29 │    50.7% │  +16.18% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.28 │    50.7% │  +15.68% │    5.0% │
+│ Home Win                                  │  2.27 │    50.7% │  +15.17% │    5.0% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Home Win                                  │  2.25 │    50.7% │  +14.15% │    4.5% │
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Nottingham Forest vs Burnley
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Nottingham Forest Win: 50.7%
+• Draw:     23.6%
+• Burnley Win: 25.7%
+
+Expected Goals:
+• Nottingham Forest (Home): 1.75 goals
+• Burnley (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Nottingham Forest (Home): W-W-L-W-L (9 pts)
+• Burnley (Away): L-W-W-W-W (12 pts)
+
+Team Statistics:
+• Nottingham Forest avg goals scored/game: 1.75 (home: 1.87)
+• Nottingham Forest avg goals conceded/game: 1.10 (home: 0.93)
+• Burnley avg goals scored/game: 1.75 (away: 1.60)
+• Burnley avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Brentford vs Fulham
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Brentford Win: 50.7%
+• Draw:     23.6%
+• Fulham Win: 25.7%
+
+Expected Goals:
+• Brentford (Home): 1.75 goals
+• Fulham (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Brentford (Home): D-W-D-L-D (6 pts)
+• Fulham (Away): W-W-L-L-W (9 pts)
+
+Team Statistics:
+• Brentford avg goals scored/game: 1.75 (home: 1.87)
+• Brentford avg goals conceded/game: 1.10 (home: 0.93)
+• Fulham avg goals scored/game: 1.75 (away: 1.60)
+• Fulham avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Leeds United vs Wolverhampton Wanderers
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Leeds United Win: 50.7%
+• Draw:     23.6%
+• Wolverhampton Wanderers Win: 25.7%
+
+Expected Goals:
+• Leeds United (Home): 1.75 goals
+• Wolverhampton Wanderers (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Leeds United (Home): W-D-W-L-W (10 pts)
+• Wolverhampton Wanderers (Away): W-W-L-W-D (10 pts)
+
+Team Statistics:
+• Leeds United avg goals scored/game: 1.75 (home: 1.87)
+• Leeds United avg goals conceded/game: 1.10 (home: 0.93)
+• Wolverhampton Wanderers avg goals scored/game: 1.75 (away: 1.60)
+• Wolverhampton Wanderers avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Manchester City vs Arsenal
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Manchester City Win: 50.7%
+• Draw:     23.6%
+• Arsenal Win: 25.7%
+
+Expected Goals:
+• Manchester City (Home): 1.75 goals
+• Arsenal (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Manchester City (Home): W-W-L-D-W (10 pts)
+• Arsenal (Away): W-W-L-W-W (12 pts)
+
+Team Statistics:
+• Manchester City avg goals scored/game: 1.75 (home: 1.87)
+• Manchester City avg goals conceded/game: 1.10 (home: 0.93)
+• Arsenal avg goals scored/game: 1.75 (away: 1.60)
+• Arsenal avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Bournemouth vs Leeds United
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Bournemouth Win: 50.7%
+• Draw:     23.6%
+• Leeds United Win: 25.7%
+
+Expected Goals:
+• Bournemouth (Home): 1.75 goals
+• Leeds United (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Bournemouth (Home): W-W-D-W-L (10 pts)
+• Leeds United (Away): D-L-L-W-W (7 pts)
+
+Team Statistics:
+• Bournemouth avg goals scored/game: 1.75 (home: 1.87)
+• Bournemouth avg goals conceded/game: 1.10 (home: 0.93)
+• Leeds United avg goals scored/game: 1.75 (away: 1.60)
+• Leeds United avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Arsenal vs Newcastle United
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Arsenal Win: 50.7%
+• Draw:     23.6%
+• Newcastle United Win: 25.7%
+
+Expected Goals:
+• Arsenal (Home): 1.75 goals
+• Newcastle United (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Arsenal (Home): D-W-W-L-W (10 pts)
+• Newcastle United (Away): W-W-W-W-W (15 pts)
+
+Team Statistics:
+• Arsenal avg goals scored/game: 1.75 (home: 1.87)
+• Arsenal avg goals conceded/game: 1.10 (home: 0.93)
+• Newcastle United avg goals scored/game: 1.75 (away: 1.60)
+• Newcastle United avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+  ⚽ Aston Villa vs Sunderland
+═══════════════════════════════════════════════════════════════════════════════
+
+📈 MATCH ANALYSIS:
+
+Match Result Probabilities:
+• Aston Villa Win: 50.7%
+• Draw:     23.6%
+• Sunderland Win: 25.7%
+
+Expected Goals:
+• Aston Villa (Home): 1.75 goals
+• Sunderland (Away): 1.18 goals
+• Total: 2.93 goals
+
+Recent Form (last 5 games):
+• Aston Villa (Home): W-W-W-D-W (13 pts)
+• Sunderland (Away): D-W-D-L-D (6 pts)
+
+Team Statistics:
+• Aston Villa avg goals scored/game: 1.75 (home: 1.87)
+• Aston Villa avg goals conceded/game: 1.10 (home: 0.93)
+• Sunderland avg goals scored/game: 1.75 (away: 1.60)
+• Sunderland avg goals conceded/game: 1.10 (away: 1.27)
+
+Special Markets:
+• Both Teams To Score: 58.1%
+• Over 2.5 Goals: 56.2%
+• Under 2.5 Goals: 43.8%
+• Over 1.5 Goals: 79.1%
+
+💰 RECOMMENDED BETS:
+
+┌───────────────────────────────────────────┬───────┬──────────┬──────────┬─────────┐
+│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │
+├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤
+│ Double Chance: Home or Draw (1X)          │  1.41 │    74.3% │   +5.00% │    0.9% │
+│ Double Chance: No Draw (12)               │  1.37 │    76.4% │   +5.00% │    0.9% │
+└───────────────────────────────────────────┴───────┴──────────┴──────────┴─────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANT NOTES                                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+• Probabilities calculated using Poisson distribution and team statistics
+• Expected Value (EV) shows potential profit/loss percentage
+• Stake % shows recommended percentage of bankroll (based on Kelly Criterion)
+• Higher form points indicate better recent performance (W=3pts, D=1pt, L=0pts)
+• Always bet responsibly and within your means
+• Past statistics do not guarantee future results
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║  Report generated by GameBoom Soccer Analysis Engine                      ║
+║  Generated at: 2026-04-14 09:46:49 UTC                                    ║
+╚════════════════════════════════════════════════════════════════════════════╝

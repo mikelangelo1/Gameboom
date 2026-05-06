@@ -53,8 +53,8 @@ async fn main() -> anyhow::Result<()> {
         Commands::Strategy { show, bankroll } => {
             handle_strategy(show, bankroll).await?;
         }
-        Commands::SoccerAnalyze { date, min_probability, output } => {
-            handle_soccer_analyze(date, min_probability, output, &db).await?;
+        Commands::SoccerAnalyze { date, days, min_probability, output } => {
+            handle_soccer_analyze(date, days, min_probability, output, &db).await?;
         }
     }
 
@@ -367,47 +367,68 @@ async fn handle_daily_slip(
 
 async fn handle_soccer_analyze(
     date: Option<String>,
+    days: u32,
     min_probability: f64,
     output: String,
     db: &Database,
 ) -> anyhow::Result<()> {
     use gameboom::betting::soccer_engine::SoccerBettingEngine;
     use gameboom::betting::soccer_report::SoccerReportGenerator;
-    use chrono::{DateTime, Utc, NaiveDate};
+    use gameboom::data::DataAggregator;
+    use chrono::{DateTime, Utc, NaiveDate, Duration};
 
     println!("⚽ REAL SOCCER ANALYSIS ENGINE\n");
     println!("Using Poisson distribution, team statistics, and form analysis");
     println!("NOT fake probability calculations!\n");
 
-    // Parse date or use today
-    let target_date: DateTime<Utc> = if let Some(date_str) = date {
+    // Parse start date or use today
+    let start_date: DateTime<Utc> = if let Some(date_str) = date {
         let naive_date = NaiveDate::parse_from_str(&date_str, "%Y-%m-%d")
             .map_err(|e| anyhow::anyhow!("Invalid date format '{}': {}. Use YYYY-MM-DD", date_str, e))?;
-        naive_date.and_hms_opt(12, 0, 0)
+        naive_date.and_hms_opt(0, 0, 0)
             .unwrap()
             .and_utc()
     } else {
         Utc::now()
     };
 
-    println!("Target date: {}", target_date.format("%Y-%m-%d"));
+    let end_date = start_date + Duration::days(days as i64);
+
+    println!("Date range: {} to {}",
+        start_date.format("%Y-%m-%d"),
+        end_date.format("%Y-%m-%d")
+    );
     println!("Min probability: {:.1}%", min_probability * 100.0);
     println!("Output file: {}\n", output);
+
+    // Auto-refresh: Fetch latest odds before analysis
+    println!("🔄 Fetching latest soccer odds from multiple bookmakers...");
+    let aggregator = DataAggregator::new(db);
+    match aggregator.fetch_odds_for_sport(gameboom::Sport::Soccer).await {
+        Ok(count) => {
+            println!("✓ Updated database with {} odds entries\n", count);
+        },
+        Err(e) => {
+            println!("⚠️  Warning: Could not fetch latest odds: {}", e);
+            println!("   Proceeding with existing data in database...\n");
+        }
+    }
 
     // Create soccer betting engine
     let engine = SoccerBettingEngine::new(db);
 
     println!("Analyzing soccer matches with REAL statistics...");
-    let options = engine.generate_daily_options(target_date, min_probability).await?;
+    let options = engine.generate_date_range_options(start_date, end_date, min_probability).await?;
 
     if options.is_empty() {
-        println!("\n❌ No soccer betting opportunities found for {}.",
-            target_date.format("%Y-%m-%d")
+        println!("\n❌ No soccer betting opportunities found for {} to {}.",
+            start_date.format("%Y-%m-%d"),
+            end_date.format("%Y-%m-%d")
         );
         println!("\nSuggestions:");
         println!("  1. Fetch latest odds: cargo run -- fetch-odds --sport soccer");
         println!("  2. Lower the probability threshold (e.g., -p 0.30)");
-        println!("  3. Try a different date");
+        println!("  3. Try a different date range");
         return Ok(());
     }
 
@@ -415,7 +436,7 @@ async fn handle_soccer_analyze(
 
     // Generate comprehensive report
     println!("Creating professional soccer analysis report...");
-    let report_path = SoccerReportGenerator::generate_report(&options, target_date, &output)?;
+    let report_path = SoccerReportGenerator::generate_report(&options, start_date, &output)?;
 
     println!("\n╔════════════════════════════════════════════════════════════════════════════╗");
     println!("║                    SOCCER ANALYSIS COMPLETE                                ║");

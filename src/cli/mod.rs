@@ -118,9 +118,13 @@ pub enum Commands {
 
     /// Analyze soccer matches with REAL analysis (Poisson, form, H2H, goals stats)
     SoccerAnalyze {
-        /// Date for analysis (YYYY-MM-DD), defaults to today
+        /// Start date for analysis (YYYY-MM-DD), defaults to today
         #[arg(short, long)]
         date: Option<String>,
+
+        /// Number of days to analyze (default: 1 day)
+        #[arg(long, default_value = "1")]
+        days: u32,
 
         /// Minimum probability threshold (0.0-1.0)
         #[arg(short = 'p', long, default_value = "0.40")]

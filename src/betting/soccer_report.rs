@@ -29,7 +29,7 @@ impl SoccerReportGenerator {
         // Group by match
         let matches = Self::group_by_match(options);
 
-        for (match_id, match_options) in matches.iter() {
+        for (_match_id, match_options) in matches.iter() {
             if let Some(first_opt) = match_options.first() {
                 report.push_str(&Self::generate_match_section(&first_opt.analysis, match_options));
                 report.push_str("\n");
@@ -194,7 +194,8 @@ impl SoccerReportGenerator {
         section.push_str("│ Bet Type                                  │ Odds  │ Prob %   │ EV %     │ Stake % │\n");
         section.push_str("├───────────────────────────────────────────┼───────┼──────────┼──────────┼─────────┤\n");
 
-        for option in options.iter().take(10) {
+        // Show all options for this match (not just 10)
+        for option in options.iter() {
             let bet_desc = Self::format_soccer_bet(&option.bet_type);
             section.push_str(&format!(
                 "│ {:41} │ {:5.2} │ {:7.1}% │ {:+7.2}% │ {:6.1}% │\n",

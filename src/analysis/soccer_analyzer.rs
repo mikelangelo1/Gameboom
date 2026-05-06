@@ -96,13 +96,13 @@ impl SoccerAnalyzer {
         let goals_scored = 0; // Would come from actual game data
         let goals_conceded = 0;
 
-        let avg_goals_scored = if games_played > 0 {
+        let _avg_goals_scored = if games_played > 0 {
             goals_scored as f64 / games_played as f64
         } else {
             1.2 // League average fallback
         };
 
-        let avg_goals_conceded = if games_played > 0 {
+        let _avg_goals_conceded = if games_played > 0 {
             goals_conceded as f64 / games_played as f64
         } else {
             1.2

@@ -5,6 +5,7 @@ pub mod multibet;
 pub mod report;
 pub mod soccer_engine;
 pub mod soccer_report;
+pub mod soccer_summary;
 
 use crate::models::BettingOption;
 use crate::models::betting::BettingStrategy;
